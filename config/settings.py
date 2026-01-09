@@ -1,0 +1,8 @@
+API_KEY = ""
+API_SECRET = ""
+
+TESTNET_ENABLED = True
+FUTURES_TESTNET_URL = "https://testnet.binancefuture.com"
+
+DEFAULT_SYMBOL = "BTCUSDT"
+DEFAULT_TIME_IN_FORCE = "GTC"
